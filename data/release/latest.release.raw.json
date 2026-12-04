@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 380148,
       "digest": null,
-      "download_count": 96,
+      "download_count": 97,
       "created_at": "2024-12-28T13:32:34Z",
       "updated_at": "2024-12-28T13:32:34Z",
       "browser_download_url": "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-musl_1.3.4_amd64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 393976,
       "digest": null,
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2024-12-28T13:32:11Z",
       "updated_at": "2024-12-28T13:32:12Z",
       "browser_download_url": "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-musl_1.3.4_i686.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 351139,
       "digest": null,
-      "download_count": 1078,
+      "download_count": 1083,
       "created_at": "2024-12-28T13:32:37Z",
       "updated_at": "2024-12-28T13:32:37Z",
       "browser_download_url": "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-pc-windows-msvc.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 433391,
       "digest": null,
-      "download_count": 1794,
+      "download_count": 1801,
       "created_at": "2024-12-28T13:32:29Z",
       "updated_at": "2024-12-28T13:32:30Z",
       "browser_download_url": "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-unknown-linux-gnu.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 482975,
       "digest": null,
-      "download_count": 259,
+      "download_count": 260,
       "created_at": "2024-12-28T13:32:34Z",
       "updated_at": "2024-12-28T13:32:34Z",
       "browser_download_url": "https://github.com/wfxr/csview/releases/download/v1.3.4/csview-v1.3.4-x86_64-unknown-linux-musl.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 340608,
       "digest": null,
-      "download_count": 1934,
+      "download_count": 1941,
       "created_at": "2024-12-28T13:32:29Z",
       "updated_at": "2024-12-28T13:32:30Z",
       "browser_download_url": "https://github.com/wfxr/csview/releases/download/v1.3.4/csview_1.3.4_amd64.deb"
