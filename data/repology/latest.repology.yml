@@ -1,441 +1,28 @@
-- repo: termux
+- repo: alpine_3_18
+  subrepo: community
   srcname: csview
   binname: csview
+  visiblename: csview
+  version: 1.2.2
+  origversion: 1.2.2-r2
+  status: outdated
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: nix_stable_25_05
+  srcname: csview
   visiblename: csview
   version: 1.3.4
   origversion: null
   status: newest
-  summary: Pretty-printing CSV/TSV/xSV on terminal
+  summary: High performance csv viewer with cjk/emoji support
   maintainers:
-    - flosnvjx@github
-- repo: alpine_3_18
-  subrepo: community
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.2.2
-  origversion: 1.2.2-r2
-  status: outdated
-  summary: Pretty csv viewer for cli with cjk/emoji support
-  maintainers:
-    - jakub@jirutka.cz
+    - figsoda@pm.me
   licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: csview
-  binname: csview-bash-completion
-  visiblename: csview-bash-completion
-  version: 1.2.2
-  origversion: 1.2.2-r2
-  status: outdated
-  summary: Bash completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: csview
-  binname: csview-fish-completion
-  visiblename: csview-fish-completion
-  version: 1.2.2
-  origversion: 1.2.2-r2
-  status: outdated
-  summary: Fish completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_18
-  subrepo: community
-  srcname: csview
-  binname: csview-zsh-completion
-  visiblename: csview-zsh-completion
-  version: 1.2.2
-  origversion: 1.2.2-r2
-  status: outdated
-  summary: Zsh completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.2.2
-  origversion: 1.2.2-r4
-  status: outdated
-  summary: Pretty csv viewer for cli with cjk/emoji support
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: csview
-  binname: csview-bash-completion
-  visiblename: csview-bash-completion
-  version: 1.2.2
-  origversion: 1.2.2-r4
-  status: outdated
-  summary: Bash completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: csview
-  binname: csview-fish-completion
-  visiblename: csview-fish-completion
-  version: 1.2.2
-  origversion: 1.2.2-r4
-  status: outdated
-  summary: Fish completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: csview
-  binname: csview-zsh-completion
-  visiblename: csview-zsh-completion
-  version: 1.2.2
-  origversion: 1.2.2-r4
-  status: outdated
-  summary: Zsh completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.3.2
-  origversion: 1.3.2-r0
-  status: outdated
-  summary: Pretty csv viewer for cli with cjk/emoji support
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: csview
-  binname: csview-bash-completion
-  visiblename: csview-bash-completion
-  version: 1.3.2
-  origversion: 1.3.2-r0
-  status: outdated
-  summary: Bash completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: csview
-  binname: csview-fish-completion
-  visiblename: csview-fish-completion
-  version: 1.3.2
-  origversion: 1.3.2-r0
-  status: outdated
-  summary: Fish completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: csview
-  binname: csview-zsh-completion
-  visiblename: csview-zsh-completion
-  version: 1.3.2
-  origversion: 1.3.2-r0
-  status: outdated
-  summary: Zsh completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.3.3
-  origversion: 1.3.3-r0
-  status: outdated
-  summary: Pretty csv viewer for cli with cjk/emoji support
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: csview
-  binname: csview-bash-completion
-  visiblename: csview-bash-completion
-  version: 1.3.3
-  origversion: 1.3.3-r0
-  status: outdated
-  summary: Bash completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: csview
-  binname: csview-fish-completion
-  visiblename: csview-fish-completion
-  version: 1.3.3
-  origversion: 1.3.3-r0
-  status: outdated
-  summary: Fish completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_21
-  subrepo: community
-  srcname: csview
-  binname: csview-zsh-completion
-  visiblename: csview-zsh-completion
-  version: 1.3.3
-  origversion: 1.3.3-r0
-  status: outdated
-  summary: Zsh completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Pretty csv viewer for cli with cjk/emoji support
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: csview
-  binname: csview-bash-completion
-  visiblename: csview-bash-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Bash completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: csview
-  binname: csview-fish-completion
-  visiblename: csview-fish-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Fish completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: csview
-  binname: csview-zsh-completion
-  visiblename: csview-zsh-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Zsh completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Pretty csv viewer for cli with cjk/emoji support
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: csview
-  binname: csview-bash-completion
-  visiblename: csview-bash-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Bash completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: csview
-  binname: csview-fish-completion
-  visiblename: csview-fish-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Fish completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: csview
-  binname: csview-zsh-completion
-  visiblename: csview-zsh-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Zsh completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Pretty csv viewer for cli with cjk/emoji support
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: csview
-  binname: csview-bash-completion
-  visiblename: csview-bash-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Bash completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: csview
-  binname: csview-fish-completion
-  visiblename: csview-fish-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Fish completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_3_24
-  subrepo: community
-  srcname: csview
-  binname: csview-zsh-completion
-  visiblename: csview-zsh-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Zsh completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Pretty csv viewer for cli with cjk/emoji support
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: csview
-  binname: csview-bash-completion
-  visiblename: csview-bash-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Bash completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: csview
-  binname: csview-fish-completion
-  visiblename: csview-fish-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Fish completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: alpine_edge
-  subrepo: community
-  srcname: csview
-  binname: csview-zsh-completion
-  visiblename: csview-zsh-completion
-  version: 1.3.4
-  origversion: 1.3.4-r0
-  status: newest
-  summary: Zsh completions for csview
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - Apache-2.0 OR MIT
-- repo: aur
-  srcname: csview
-  binname: csview
-  visiblename: csview
-  version: 1.3.4
-  origversion: 1.3.4-1
-  status: newest
-  summary: Pretty and fast csv viewer for cli with cjk/emoji support
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - MIT OR Apache-2.0
+    - MIT
+    - Apache-2.0
 - repo: aur
   srcname: csview-bin
   binname: csview-bin
@@ -456,6 +43,494 @@
   version: 1.3.4.r7.g8ac4de0
   origversion: 1.3.4.r7.g8ac4de0-1
   status: rolling
+  summary: Pretty and fast csv viewer for cli with cjk/emoji support
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - MIT OR Apache-2.0
+- repo: nix_stable_25_11
+  srcname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: null
+  status: newest
+  summary: High performance csv viewer with cjk/emoji support
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.2.2
+  origversion: 1.2.2-r2
+  status: outdated
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.2.2
+  origversion: 1.2.2-r2
+  status: outdated
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_18
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.2.2
+  origversion: 1.2.2-r2
+  status: outdated
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.2.2
+  origversion: 1.2.2-r4
+  status: outdated
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.2.2
+  origversion: 1.2.2-r4
+  status: outdated
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: scoop
+  subrepo: main
+  binname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: null
+  status: newest
+  licenses:
+    - MIT|Apache-2.0
+- repo: alpine_3_19
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.2.2
+  origversion: 1.2.2-r4
+  status: outdated
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_19
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.2.2
+  origversion: 1.2.2-r4
+  status: outdated
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.3.2
+  origversion: 1.3.2-r0
+  status: outdated
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.3.2
+  origversion: 1.3.2-r0
+  status: outdated
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.3.2
+  origversion: 1.3.2-r0
+  status: outdated
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.3.2
+  origversion: 1.3.2-r0
+  status: outdated
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.3.3
+  origversion: 1.3.3-r0
+  status: outdated
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.3.3
+  origversion: 1.3.3-r0
+  status: outdated
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.3.3
+  origversion: 1.3.3-r0
+  status: outdated
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_21
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.3.3
+  origversion: 1.3.3-r0
+  status: outdated
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_24
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Pretty csv viewer for cli with cjk/emoji support
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: csview
+  binname: csview-bash-completion
+  visiblename: csview-bash-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Bash completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: csview
+  binname: csview-fish-completion
+  visiblename: csview-fish-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Fish completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: alpine_edge
+  subrepo: community
+  srcname: csview
+  binname: csview-zsh-completion
+  visiblename: csview-zsh-completion
+  version: 1.3.4
+  origversion: 1.3.4-r0
+  status: newest
+  summary: Zsh completions for csview
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - Apache-2.0 OR MIT
+- repo: aur
+  srcname: csview
+  binname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: 1.3.4-1
+  status: newest
   summary: Pretty and fast csv viewer for cli with cjk/emoji support
   maintainers:
     - fallback-mnt-aur@repology
@@ -526,30 +601,6 @@
   licenses:
     - MIT
     - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: csview
-  visiblename: csview
-  version: 1.3.4
-  origversion: null
-  status: newest
-  summary: High performance csv viewer with cjk/emoji support
-  maintainers:
-    - figsoda@pm.me
-  licenses:
-    - MIT
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: csview
-  visiblename: csview
-  version: 1.3.4
-  origversion: null
-  status: newest
-  summary: High performance csv viewer with cjk/emoji support
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: csview
   visiblename: csview
@@ -562,6 +613,15 @@
   licenses:
     - MIT
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: csview
+  visiblename: csview
+  version: 1.3.4
+  origversion: null
+  status: newest
+  summary: High performance csv viewer with cjk/emoji support
+  maintainers:
+    - mrjarviscraft+nix@gmail.com
 - repo: nix_unstable
   srcname: csview
   visiblename: csview
@@ -607,12 +667,13 @@
     - pkgsrc-users@netbsd.org
   categories:
     - textproc
-- repo: scoop
-  subrepo: main
+- repo: termux
+  srcname: csview
   binname: csview
   visiblename: csview
   version: 1.3.4
   origversion: null
   status: newest
-  licenses:
-    - MIT|Apache-2.0
+  summary: Pretty-printing CSV/TSV/xSV on terminal
+  maintainers:
+    - flosnvjx@github
