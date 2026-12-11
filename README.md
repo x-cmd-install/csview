@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 6 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 7 | 1 | 0 | 0 |
-| last180d | 2026-06-13 | 0 | 6 | 7 | 1 | 0 | 6 |
-| 360d | 2025-12-15 | 0 | 20 | 7 | 1 | 0 | 23 |
-| last720d | 2024-12-20 | 1 | 26 | 7 | 1 | 1 | 37 |
+| 30d | 2026-11-11 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 6 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 7 | 1 | 0 | 0 |
+| last180d | 2026-06-14 | 0 | 6 | 7 | 1 | 0 | 6 |
+| 360d | 2025-12-16 | 0 | 20 | 7 | 1 | 0 | 23 |
+| last720d | 2024-12-21 | 1 | 26 | 7 | 1 | 1 | 37 |
 
 ## Release assets
 
@@ -89,16 +89,6 @@ Lowest-scoring checks:
 | [csview_1.3.4_armhf.deb](https://github.com/wfxr/csview/releases/download/v1.3.4/csview_1.3.4_armhf.deb) | 344.4 KiB | `runtime/deb/armhf` |
 | [csview_1.3.4_i686.deb](https://github.com/wfxr/csview/releases/download/v1.3.4/csview_1.3.4_i686.deb) | 354.8 KiB | `other` |
 
-## Distribution status
-
-Reported by **55** distros on [repology.org](https://repology.org/project/csview). **35** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.3.4` | ✅ latest |
-| Nix unstable | `1.3.4` | ✅ latest |
-| Alpine edge | `1.3.4` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for csview lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `csview` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +98,4 @@ Install metadata for csview lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:37:35Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:20:23Z._
